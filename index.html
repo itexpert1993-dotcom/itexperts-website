@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IT EXPERTS | Complete IT Solutions</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  font-family:Arial,sans-serif;
+  color:#1b2430;
+  background:#f5f7fb;
+}
+header{
+  background:#071b38;
+  color:#fff;
+  padding:16px 7%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  position:sticky;
+  top:0;
+  z-index:1000;
+}
+.logo{
+  font-size:28px;
+  font-weight:800;
+  letter-spacing:1px;
+}
+.logo span{color:#2196f3}
+nav a{
+  color:white;
+  text-decoration:none;
+  margin-left:22px;
+  font-size:15px;
+}
+.hero{
+  min-height:600px;
+  padding:90px 7%;
+  background:linear-gradient(135deg,#06162f,#0c3c78,#1269ad);
+  color:white;
+  display:flex;
+  align-items:center;
+}
+.hero-content{max-width:800px}
+.tag{
+  display:inline-block;
+  border:1px solid #55b6ff;
+  padding:10px 18px;
+  border-radius:30px;
+  margin-bottom:22px;
+}
+h1{
+  font-size:58px;
+  line-height:1.1;
+  margin-bottom:25px;
+}
+h1 span{color:#42b6ff}
+.hero p{
+  font-size:20px;
+  line-height:1.7;
+  max-width:700px;
+  margin-bottom:30px;
+}
+.btn{
+  display:inline-block;
+  padding:15px 28px;
+  margin:5px;
+  border-radius:7px;
+  text-decoration:none;
+  font-weight:bold;
+}
+.primary{background:#28a9f7;color:white}
+.whatsapp{background:#25d366;color:white}
+section{padding:75px 7%}
+.section-title{
+  text-align:center;
+  margin-bottom:45px;
+}
+.section-title h2{
+  font-size:38px;
+  color:#092b57;
+  margin-bottom:12px;
+}
+.section-title p{color:#666;font-size:17px}
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:22px;
+}
+.card{
+  background:white;
+  padding:30px;
+  border-radius:12px;
+  box-shadow:0 5px 20px rgba(0,0,0,.08);
+}
+.card h3{
+  color:#0b4f91;
+  margin-bottom:12px;
+}
+.card p{line-height:1.6;color:#555}
+.dark-section{
+  background:#082850;
+  color:white;
+}
+.dark-section .section-title h2{color:white}
+.dark-section .section-title p{color:#d9e6f5}
+.why{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+  gap:20px;
+}
+.why div{
+  padding:25px;
+  background:#103c70;
+  border-radius:10px;
+}
+.contact{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:40px;
+}
+.contact-box{
+  background:white;
+  padding:30px;
+  border-radius:12px;
+}
+input,textarea{
+  width:100%;
+  padding:14px;
+  margin:10px 0;
+  border:1px solid #ddd;
+  border-radius:6px;
+}
+button{
+  border:0;
+  cursor:pointer;
+  font-size:16px;
+}
+footer{
+  background:#05152c;
+  color:white;
+  text-align:center;
+  padding:30px;
+}
+.floating-whatsapp{
+  position:fixed;
+  right:20px;
+  bottom:20px;
+  background:#25d366;
+  color:white;
+  padding:16px 22px;
+  border-radius:50px;
+  text-decoration:none;
+  font-weight:bold;
+  box-shadow:0 4px 15px rgba(0,0,0,.25);
+}
+@media(max-width:700px){
+  nav{display:none}
+  h1{font-size:38px}
+  .hero{min-height:520px}
+  .contact{grid-template-columns:1fr}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">IT<span>EXPERTS</span></div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#products">Products</a>
+    <a href="#solutions">Solutions</a>
+    <a href="#about">About Us</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <div class="hero-content">
+    <div class="tag">COMPLETE IT SOLUTIONS FOR BUSINESS</div>
+    <h1>Your Trusted Partner for <span>Complete IT Solutions</span></h1>
+    <p>
+      We supply reliable IT hardware, software and technology solutions
+      for Corporate, Government, Resellers and Bulk Buyers across India.
+    </p>
+    <a class="btn primary" href="#contact">Request a Quote</a>
+    <a class="btn whatsapp"
+       href="https://wa.me/919311968453"
+       target="_blank">WhatsApp Us</a>
+  </div>
+</section>
+
+<section id="products">
+  <div class="section-title">
+    <h2>Our Products & Solutions</h2>
+    <p>Complete IT infrastructure and technology solutions under one roof.</p>
+  </div>
+
+  <div class="grid">
+    <div class="card">
+      <h3>💻 Laptops</h3>
+      <p>Business, gaming and professional laptops from leading brands.</p>
+    </div>
+
+    <div class="card">
+      <h3>🖥️ Desktops</h3>
+      <p>Branded and assembled desktops for office and business requirements.</p>
+    </div>
+
+    <div class="card">
+      <h3>🗄️ Servers & Storage</h3>
+      <p>Servers, server RAM, storage, SSD, HDD and enterprise solutions.</p>
+    </div>
+
+    <div class="card">
+      <h3>🌐 Networking</h3>
+      <p>Networking products, switches, routers and IT infrastructure.</p>
+    </div>
+
+    <div class="card">
+      <h3>🖨️ Printers & Accessories</h3>
+      <p>Printers, UPS, accessories and complete office IT requirements.</p>
+    </div>
+
+    <div class="card">
+      <h3>🛡️ Software & Licenses</h3>
+      <p>Genuine software, Windows, Office and business technology solutions.</p>
+    </div>
+  </div>
+</section>
+
+<section class="dark-section" id="solutions">
+  <div class="section-title">
+    <h2>Who We Serve</h2>
+    <p>Reliable IT supply partner for businesses and organizations across India.</p>
+  </div>
+
+  <div class="why">
+    <div>
+      <h3>Corporate Companies</h3>
+      <p>Bulk IT procurement and complete infrastructure solutions.</p>
+    </div>
+    <div>
+      <h3>Government Organizations</h3>
+      <p>Professional support for institutional and project-based requirements.</p>
+    </div>
+    <div>
+      <h3>IT Resellers</h3>
+      <p>Competitive sourcing and bulk product availability.</p>
+    </div>
+    <div>
+      <h3>Bulk Buyers</h3>
+      <p>Large quantity requirements with personalized assistance.</p>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="section-title">
+    <h2>Why Choose IT EXPERTS?</h2>
+    <p>We focus on reliable products, competitive pricing and professional service.</p>
+  </div>
+
+  <div class="grid">
+    <div class="card">
+      <h3>✓ Genuine Products</h3>
+      <p>Reliable and quality-focused IT products and solutions.</p>
+    </div>
+    <div class="card">
+      <h3>✓ Bulk Supply</h3>
+      <p>Specialized support for bulk and business requirements.</p>
+    </div>
+    <div class="card">
+      <h3>✓ PAN India</h3>
+      <p>Serving customers and businesses across India.</p>
+    </div>
+    <div class="card">
+      <h3>✓ Quick Support</h3>
+      <p>Contact us directly through WhatsApp, phone or email.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="section-title">
+    <h2>Request a Quote</h2>
+    <p>Tell us your requirement and our team will assist you.</p>
+  </div>
+
+  <div class="contact">
+    <div class="contact-box">
+      <h2>Contact IT EXPERTS</h2>
+      <br>
+      <p><strong>WhatsApp / Phone:</strong> 9311968453</p>
+      <br>
+      <p><strong>Email:</strong> itexpert1993@gmail.com</p>
+      <br>
+      <a class="btn whatsapp"
+         href="https://wa.me/919311968453"
+         target="_blank">Chat on WhatsApp</a>
+    </div>
+
+    <div class="contact-box">
+      <form>
+        <input type="text" placeholder="Your Name">
+        <input type="text" placeholder="Company Name">
+        <input type="tel" placeholder="Phone Number">
+        <input type="email" placeholder="Email Address">
+        <textarea rows="5" placeholder="Tell us your requirement"></textarea>
+        <a class="btn primary"
+           href="mailto:itexpert1993@gmail.com">
+           Send Requirement
+        </a>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <h2>IT EXPERTS</h2>
+  <p>Complete IT Solutions | Corporate | Government | Resellers | Bulk Supply</p>
+  <br>
+  <p>© 2026 IT EXPERTS. All Rights Reserved.</p>
+</footer>
+
+<a class="floating-whatsapp"
+   href="https://wa.me/919311968453"
+   target="_blank">WhatsApp Us</a>
+
+</body>
+</html>
