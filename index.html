@@ -3,164 +3,433 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>IT EXPERTS | Complete IT Solutions</title>
+
 <style>
-*{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth}
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
 body{
-  font-family:Arial,sans-serif;
-  color:#1b2430;
-  background:#f5f7fb;
+    background:#f5f7fb;
+    color:#182230;
 }
+
+/* HEADER */
 header{
-  background:#071b38;
-  color:#fff;
-  padding:16px 7%;
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  position:sticky;
-  top:0;
-  z-index:1000;
+    background:#ffffff;
+    position:sticky;
+    top:0;
+    z-index:1000;
+    box-shadow:0 2px 15px rgba(0,0,0,0.08);
 }
+
+.navbar{
+    max-width:1200px;
+    margin:auto;
+    padding:15px 20px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+}
+
 .logo{
-  font-size:28px;
-  font-weight:800;
-  letter-spacing:1px;
+    display:flex;
+    align-items:center;
+    gap:10px;
 }
-.logo span{color:#2196f3}
+
+.logo-box{
+    font-size:30px;
+    font-weight:900;
+    color:#0b57d0;
+    border-left:6px solid #0b57d0;
+    padding-left:8px;
+}
+
+.logo-text{
+    font-size:12px;
+    letter-spacing:3px;
+    color:#555;
+    font-weight:bold;
+}
+
 nav a{
-  color:white;
-  text-decoration:none;
-  margin-left:22px;
-  font-size:15px;
+    text-decoration:none;
+    color:#172033;
+    margin-left:22px;
+    font-weight:600;
+    font-size:14px;
 }
+
+nav a:hover{
+    color:#0b57d0;
+}
+
+/* HERO */
 .hero{
-  min-height:600px;
-  padding:90px 7%;
-  background:linear-gradient(135deg,#06162f,#0c3c78,#1269ad);
-  color:white;
-  display:flex;
-  align-items:center;
+    min-height:650px;
+    background:
+    linear-gradient(90deg,rgba(4,20,55,0.94),rgba(4,40,100,0.72)),
+    url("https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=1800&q=80");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    align-items:center;
+    color:white;
 }
-.hero-content{max-width:800px}
+
+.hero-content{
+    max-width:1200px;
+    width:100%;
+    margin:auto;
+    padding:50px 20px;
+}
+
 .tag{
-  display:inline-block;
-  border:1px solid #55b6ff;
-  padding:10px 18px;
-  border-radius:30px;
-  margin-bottom:22px;
+    display:inline-block;
+    border:1px solid rgba(255,255,255,0.5);
+    padding:10px 18px;
+    border-radius:30px;
+    font-size:13px;
+    letter-spacing:2px;
+    margin-bottom:25px;
 }
-h1{
-  font-size:58px;
-  line-height:1.1;
-  margin-bottom:25px;
+
+.hero h1{
+    font-size:58px;
+    max-width:750px;
+    line-height:1.1;
+    margin-bottom:25px;
 }
-h1 span{color:#42b6ff}
+
+.hero h1 span{
+    color:#35a9ff;
+}
+
 .hero p{
-  font-size:20px;
-  line-height:1.7;
-  max-width:700px;
-  margin-bottom:30px;
+    max-width:650px;
+    font-size:19px;
+    line-height:1.7;
+    color:#e2e8f5;
+    margin-bottom:35px;
 }
+
 .btn{
-  display:inline-block;
-  padding:15px 28px;
-  margin:5px;
-  border-radius:7px;
-  text-decoration:none;
-  font-weight:bold;
+    display:inline-block;
+    padding:16px 28px;
+    text-decoration:none;
+    border-radius:8px;
+    font-weight:bold;
+    margin-right:12px;
+    margin-top:10px;
 }
-.primary{background:#28a9f7;color:white}
-.whatsapp{background:#25d366;color:white}
-section{padding:75px 7%}
+
+.btn-primary{
+    background:#0b84ff;
+    color:white;
+}
+
+.btn-secondary{
+    background:#25d366;
+    color:white;
+}
+
+/* TRUST */
+.trust{
+    background:white;
+    padding:30px 20px;
+}
+
+.trust-box{
+    max-width:1200px;
+    margin:auto;
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:20px;
+    text-align:center;
+}
+
+.trust-item{
+    font-weight:bold;
+    color:#23314d;
+    padding:15px;
+}
+
+/* SECTION */
+.section{
+    max-width:1200px;
+    margin:auto;
+    padding:80px 20px;
+}
+
 .section-title{
-  text-align:center;
-  margin-bottom:45px;
+    text-align:center;
+    margin-bottom:15px;
+    font-size:38px;
+    color:#10244a;
 }
-.section-title h2{
-  font-size:38px;
-  color:#092b57;
-  margin-bottom:12px;
+
+.section-subtitle{
+    text-align:center;
+    color:#667085;
+    max-width:750px;
+    margin:0 auto 45px;
+    line-height:1.7;
 }
-.section-title p{color:#666;font-size:17px}
-.grid{
-  display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
-  gap:22px;
+
+/* PRODUCTS */
+.products{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:25px;
 }
+
 .card{
-  background:white;
-  padding:30px;
-  border-radius:12px;
-  box-shadow:0 5px 20px rgba(0,0,0,.08);
+    background:white;
+    border-radius:14px;
+    overflow:hidden;
+    box-shadow:0 5px 25px rgba(0,0,0,0.08);
+    transition:0.3s;
 }
+
+.card:hover{
+    transform:translateY(-7px);
+}
+
+.card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:25px;
+}
+
 .card h3{
-  color:#0b4f91;
-  margin-bottom:12px;
+    font-size:22px;
+    margin-bottom:12px;
+    color:#14213d;
 }
-.card p{line-height:1.6;color:#555}
-.dark-section{
-  background:#082850;
-  color:white;
+
+.card p{
+    color:#667085;
+    line-height:1.6;
+    font-size:15px;
 }
-.dark-section .section-title h2{color:white}
-.dark-section .section-title p{color:#d9e6f5}
-.why{
-  display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
-  gap:20px;
+
+/* SEGMENTS */
+.segments{
+    background:#0d1d3a;
+    color:white;
 }
-.why div{
-  padding:25px;
-  background:#103c70;
-  border-radius:10px;
+
+.segment-grid{
+    max-width:1200px;
+    margin:auto;
+    padding:75px 20px;
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:20px;
 }
+
+.segment{
+    background:rgba(255,255,255,0.08);
+    border:1px solid rgba(255,255,255,0.12);
+    padding:35px 20px;
+    border-radius:12px;
+    text-align:center;
+}
+
+.segment h3{
+    margin:15px 0 10px;
+    font-size:21px;
+}
+
+.segment p{
+    color:#cbd5e1;
+    line-height:1.6;
+}
+
+/* ABOUT */
+.about{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:50px;
+    align-items:center;
+}
+
+.about img{
+    width:100%;
+    border-radius:15px;
+}
+
+.about h2{
+    font-size:38px;
+    color:#10244a;
+    margin-bottom:20px;
+}
+
+.about p{
+    color:#667085;
+    line-height:1.8;
+    margin-bottom:20px;
+}
+
+/* QUOTE */
+.quote{
+    background:linear-gradient(135deg,#0b57d0,#06357d);
+    color:white;
+}
+
+.quote-container{
+    max-width:900px;
+    margin:auto;
+    padding:70px 20px;
+    text-align:center;
+}
+
+.quote h2{
+    font-size:38px;
+    margin-bottom:15px;
+}
+
+.quote p{
+    color:#dbeafe;
+    margin-bottom:30px;
+    line-height:1.7;
+}
+
+.form{
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    text-align:left;
+}
+
+.form input,
+.form textarea{
+    width:100%;
+    padding:15px;
+    margin-bottom:15px;
+    border:1px solid #d0d5dd;
+    border-radius:8px;
+    font-size:15px;
+}
+
+.form textarea{
+    height:120px;
+}
+
+.form button{
+    background:#0b57d0;
+    color:white;
+    border:none;
+    padding:16px 28px;
+    border-radius:8px;
+    font-size:16px;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+/* CONTACT */
 .contact{
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  gap:40px;
+    text-align:center;
 }
-.contact-box{
-  background:white;
-  padding:30px;
-  border-radius:12px;
+
+.contact p{
+    margin:12px;
+    color:#667085;
 }
-input,textarea{
-  width:100%;
-  padding:14px;
-  margin:10px 0;
-  border:1px solid #ddd;
-  border-radius:6px;
-}
-button{
-  border:0;
-  cursor:pointer;
-  font-size:16px;
-}
+
+/* FOOTER */
 footer{
-  background:#05152c;
-  color:white;
-  text-align:center;
-  padding:30px;
+    background:#091426;
+    color:#cbd5e1;
+    padding:50px 20px 20px;
 }
-.floating-whatsapp{
-  position:fixed;
-  right:20px;
-  bottom:20px;
-  background:#25d366;
-  color:white;
-  padding:16px 22px;
-  border-radius:50px;
-  text-decoration:none;
-  font-weight:bold;
-  box-shadow:0 4px 15px rgba(0,0,0,.25);
+
+.footer-container{
+    max-width:1200px;
+    margin:auto;
+    display:grid;
+    grid-template-columns:2fr 1fr 1fr;
+    gap:40px;
 }
-@media(max-width:700px){
-  nav{display:none}
-  h1{font-size:38px}
-  .hero{min-height:520px}
-  .contact{grid-template-columns:1fr}
+
+footer h3{
+    color:white;
+    margin-bottom:18px;
+}
+
+footer p,
+footer a{
+    color:#aab4c4;
+    text-decoration:none;
+    line-height:2;
+}
+
+.copyright{
+    max-width:1200px;
+    margin:40px auto 0;
+    padding-top:20px;
+    border-top:1px solid #243247;
+    text-align:center;
+}
+
+/* WHATSAPP */
+.whatsapp{
+    position:fixed;
+    right:20px;
+    bottom:20px;
+    background:#25d366;
+    color:white;
+    padding:16px 22px;
+    border-radius:50px;
+    text-decoration:none;
+    font-weight:bold;
+    box-shadow:0 5px 20px rgba(0,0,0,0.25);
+}
+
+/* MOBILE */
+@media(max-width:800px){
+
+    nav{
+        display:none;
+    }
+
+    .hero h1{
+        font-size:40px;
+    }
+
+    .products{
+        grid-template-columns:1fr;
+    }
+
+    .trust-box{
+        grid-template-columns:1fr 1fr;
+    }
+
+    .segment-grid{
+        grid-template-columns:1fr 1fr;
+    }
+
+    .about{
+        grid-template-columns:1fr;
+    }
+
+    .footer-container{
+        grid-template-columns:1fr;
+    }
 }
 </style>
 </head>
@@ -168,167 +437,298 @@ footer{
 <body>
 
 <header>
-  <div class="logo">IT<span>EXPERTS</span></div>
-  <nav>
-    <a href="#home">Home</a>
-    <a href="#products">Products</a>
-    <a href="#solutions">Solutions</a>
-    <a href="#about">About Us</a>
-    <a href="#contact">Contact</a>
-  </nav>
+<div class="navbar">
+
+<div class="logo">
+<div class="logo-box">IT EXPERTS</div>
+<div class="logo-text">COMPLETE IT SOLUTIONS</div>
+</div>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#products">Products</a>
+<a href="#solutions">Solutions</a>
+<a href="#about">About</a>
+<a href="#contact">Contact</a>
+</nav>
+
+</div>
 </header>
 
+
 <section class="hero" id="home">
-  <div class="hero-content">
-    <div class="tag">COMPLETE IT SOLUTIONS FOR BUSINESS</div>
-    <h1>Your Trusted Partner for <span>Complete IT Solutions</span></h1>
-    <p>
-      We supply reliable IT hardware, software and technology solutions
-      for Corporate, Government, Resellers and Bulk Buyers across India.
-    </p>
-    <a class="btn primary" href="#contact">Request a Quote</a>
-    <a class="btn whatsapp"
-       href="https://wa.me/919311968453"
-       target="_blank">WhatsApp Us</a>
-  </div>
+<div class="hero-content">
+
+<div class="tag">COMPLETE IT SOLUTIONS FOR BUSINESS</div>
+
+<h1>Your Trusted Partner for <span>Complete IT Solutions</span></h1>
+
+<p>
+We supply reliable IT hardware, software and technology solutions for
+Corporate, Government, Resellers and Bulk requirements across India.
+</p>
+
+<a href="#contact" class="btn btn-primary">Request a Quote →</a>
+
+<a href="https://wa.me/" class="btn btn-secondary">WhatsApp Us</a>
+
+</div>
 </section>
 
-<section id="products">
-  <div class="section-title">
-    <h2>Our Products & Solutions</h2>
-    <p>Complete IT infrastructure and technology solutions under one roof.</p>
-  </div>
 
-  <div class="grid">
-    <div class="card">
-      <h3>💻 Laptops</h3>
-      <p>Business, gaming and professional laptops from leading brands.</p>
-    </div>
+<section class="trust">
+<div class="trust-box">
 
-    <div class="card">
-      <h3>🖥️ Desktops</h3>
-      <p>Branded and assembled desktops for office and business requirements.</p>
-    </div>
+<div class="trust-item">✓ Genuine Products</div>
+<div class="trust-item">✓ Warranty Backed</div>
+<div class="trust-item">✓ PAN India Supply</div>
+<div class="trust-item">✓ Bulk Order Support</div>
 
-    <div class="card">
-      <h3>🗄️ Servers & Storage</h3>
-      <p>Servers, server RAM, storage, SSD, HDD and enterprise solutions.</p>
-    </div>
-
-    <div class="card">
-      <h3>🌐 Networking</h3>
-      <p>Networking products, switches, routers and IT infrastructure.</p>
-    </div>
-
-    <div class="card">
-      <h3>🖨️ Printers & Accessories</h3>
-      <p>Printers, UPS, accessories and complete office IT requirements.</p>
-    </div>
-
-    <div class="card">
-      <h3>🛡️ Software & Licenses</h3>
-      <p>Genuine software, Windows, Office and business technology solutions.</p>
-    </div>
-  </div>
+</div>
 </section>
 
-<section class="dark-section" id="solutions">
-  <div class="section-title">
-    <h2>Who We Serve</h2>
-    <p>Reliable IT supply partner for businesses and organizations across India.</p>
-  </div>
 
-  <div class="why">
-    <div>
-      <h3>Corporate Companies</h3>
-      <p>Bulk IT procurement and complete infrastructure solutions.</p>
-    </div>
-    <div>
-      <h3>Government Organizations</h3>
-      <p>Professional support for institutional and project-based requirements.</p>
-    </div>
-    <div>
-      <h3>IT Resellers</h3>
-      <p>Competitive sourcing and bulk product availability.</p>
-    </div>
-    <div>
-      <h3>Bulk Buyers</h3>
-      <p>Large quantity requirements with personalized assistance.</p>
-    </div>
-  </div>
+<section class="section" id="products">
+
+<h2 class="section-title">Our IT Products & Solutions</h2>
+
+<p class="section-subtitle">
+From laptops and desktops to enterprise servers, networking and software,
+IT EXPERTS provides complete technology solutions for your business.
+</p>
+
+<div class="products">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=800&q=80">
+<div class="card-content">
+<h3>Laptops</h3>
+<p>Business, professional, gaming and enterprise laptops from major brands.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1593640408182-31c70c8268f5?auto=format&fit=crop&w=800&q=80">
+<div class="card-content">
+<h3>Desktops & Workstations</h3>
+<p>Branded and assembled desktops, workstations and customized PC solutions.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=800&q=80">
+<div class="card-content">
+<h3>Servers & Storage</h3>
+<p>Enterprise servers, server RAM, SSD, HDD, NAS and storage solutions.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1544197150-b99a580bb7a8?auto=format&fit=crop&w=800&q=80">
+<div class="card-content">
+<h3>Networking</h3>
+<p>Switches, routers, firewalls, Wi-Fi and complete networking infrastructure.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1612815154858-60aa4c59eaa6?auto=format&fit=crop&w=800&q=80">
+<div class="card-content">
+<h3>Printers & Accessories</h3>
+<p>Printers, scanners, UPS, CCTV and essential IT accessories.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1556075798-4825dfaaf498?auto=format&fit=crop&w=800&q=80">
+<div class="card-content">
+<h3>Software & Licenses</h3>
+<p>Genuine Windows, Microsoft Office, antivirus and business software licensing.</p>
+</div>
+</div>
+
+</div>
 </section>
 
-<section id="about">
-  <div class="section-title">
-    <h2>Why Choose IT EXPERTS?</h2>
-    <p>We focus on reliable products, competitive pricing and professional service.</p>
-  </div>
 
-  <div class="grid">
-    <div class="card">
-      <h3>✓ Genuine Products</h3>
-      <p>Reliable and quality-focused IT products and solutions.</p>
-    </div>
-    <div class="card">
-      <h3>✓ Bulk Supply</h3>
-      <p>Specialized support for bulk and business requirements.</p>
-    </div>
-    <div class="card">
-      <h3>✓ PAN India</h3>
-      <p>Serving customers and businesses across India.</p>
-    </div>
-    <div class="card">
-      <h3>✓ Quick Support</h3>
-      <p>Contact us directly through WhatsApp, phone or email.</p>
-    </div>
-  </div>
+<section class="segments" id="solutions">
+
+<div class="segment-grid">
+
+<div class="segment">
+<h3>Corporate</h3>
+<p>Reliable IT procurement and infrastructure solutions for businesses.</p>
+</div>
+
+<div class="segment">
+<h3>Government</h3>
+<p>Technology supply solutions for government and institutional requirements.</p>
+</div>
+
+<div class="segment">
+<h3>Resellers</h3>
+<p>Competitive pricing and bulk supply support for IT resellers.</p>
+</div>
+
+<div class="segment">
+<h3>Bulk Supply</h3>
+<p>Large quantity orders with customized quotation and sourcing support.</p>
+</div>
+
+</div>
+
 </section>
 
-<section id="contact">
-  <div class="section-title">
-    <h2>Request a Quote</h2>
-    <p>Tell us your requirement and our team will assist you.</p>
-  </div>
 
-  <div class="contact">
-    <div class="contact-box">
-      <h2>Contact IT EXPERTS</h2>
-      <br>
-      <p><strong>WhatsApp / Phone:</strong> 9311968453</p>
-      <br>
-      <p><strong>Email:</strong> itexpert1993@gmail.com</p>
-      <br>
-      <a class="btn whatsapp"
-         href="https://wa.me/919311968453"
-         target="_blank">Chat on WhatsApp</a>
-    </div>
+<section class="section">
 
-    <div class="contact-box">
-      <form>
-        <input type="text" placeholder="Your Name">
-        <input type="text" placeholder="Company Name">
-        <input type="tel" placeholder="Phone Number">
-        <input type="email" placeholder="Email Address">
-        <textarea rows="5" placeholder="Tell us your requirement"></textarea>
-        <a class="btn primary"
-           href="mailto:itexpert1993@gmail.com">
-           Send Requirement
-        </a>
-      </form>
-    </div>
-  </div>
+<div class="about" id="about">
+
+<img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=1000&q=80">
+
+<div>
+<h2>Why Choose IT EXPERTS?</h2>
+
+<p>
+IT EXPERTS is your complete technology partner for IT hardware,
+software, networking and enterprise infrastructure requirements.
+</p>
+
+<p>
+We understand the needs of Corporate, Government departments,
+resellers and businesses looking for reliable products, competitive pricing
+and professional service.
+</p>
+
+<p>
+Our goal is simple — provide the right IT solution at the right price.
+</p>
+</div>
+
+</div>
+
 </section>
+
+
+<section class="quote" id="contact">
+
+<div class="quote-container">
+
+<h2>Request a Quote</h2>
+
+<p>
+Send us your requirement and our team will provide you with the best possible solution.
+</p>
+
+<div class="form">
+
+<form onsubmit="sendQuote(); return false;">
+
+<input type="text" id="name" placeholder="Your Name" required>
+
+<input type="text" id="company" placeholder="Company Name">
+
+<input type="tel" id="phone" placeholder="Phone Number" required>
+
+<input type="email" id="email" placeholder="Email Address">
+
+<textarea id="requirement" placeholder="Tell us your requirement..." required></textarea>
+
+<button type="submit">Send Requirement on WhatsApp</button>
+
+</form>
+
+</div>
+
+</div>
+
+</section>
+
+
+<section class="section contact">
+
+<h2 class="section-title">Get In Touch</h2>
+
+<p>Email: itexpert1993@gmail.com</p>
+
+<p>Business: IT EXPERTS – Complete IT Solutions</p>
+
+<p>Serving Corporate, Government, Resellers & Bulk Customers Across India</p>
+
+</section>
+
 
 <footer>
-  <h2>IT EXPERTS</h2>
-  <p>Complete IT Solutions | Corporate | Government | Resellers | Bulk Supply</p>
-  <br>
-  <p>© 2026 IT EXPERTS. All Rights Reserved.</p>
+
+<div class="footer-container">
+
+<div>
+<h3>IT EXPERTS</h3>
+<p>
+Complete IT Solutions for businesses across India.
+Hardware, software, networking, servers and technology solutions.
+</p>
+</div>
+
+<div>
+<h3>Products</h3>
+<p>Laptops</p>
+<p>Desktops</p>
+<p>Servers & Storage</p>
+<p>Networking</p>
+</div>
+
+<div>
+<h3>Business Segments</h3>
+<p>Corporate</p>
+<p>Government</p>
+<p>Resellers</p>
+<p>Bulk Supply</p>
+</div>
+
+</div>
+
+<div class="copyright">
+© 2026 IT EXPERTS. All Rights Reserved.
+</div>
+
 </footer>
 
-<a class="floating-whatsapp"
-   href="https://wa.me/919311968453"
-   target="_blank">WhatsApp Us</a>
+
+<a href="https://wa.me/" class="whatsapp">
+WhatsApp Us
+</a>
+
+
+<script>
+
+function sendQuote(){
+
+const name = document.getElementById("name").value;
+const company = document.getElementById("company").value;
+const phone = document.getElementById("phone").value;
+const email = document.getElementById("email").value;
+const requirement = document.getElementById("requirement").value;
+
+/* APNA WHATSAPP NUMBER YAHAN ADD KAREN */
+const whatsappNumber = "919311968453";
+
+const message =
+"Hello IT EXPERTS,%0A%0A" +
+"Name: " + name + "%0A" +
+"Company: " + company + "%0A" +
+"Phone: " + phone + "%0A" +
+"Email: " + email + "%0A%0A" +
+"Requirement:%0A" + requirement;
+
+window.open(
+"https://wa.me/" + whatsappNumber + "?text=" + message,
+"_blank"
+);
+
+}
+
+</script>
 
 </body>
 </html>
