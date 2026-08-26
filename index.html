@@ -1,62 +1,111 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>IT EXPERTS | Complete IT Solutions</title>
-<style>
-*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,Helvetica,sans-serif}
-html{scroll-behavior:smooth}body{background:#f5f7fb;color:#182230}
-header{background:#fff;position:sticky;top:0;z-index:1000;box-shadow:0 2px 15px rgba(0,0,0,.08)}
-.navbar{max-width:1200px;margin:auto;padding:15px 20px;display:flex;align-items:center;justify-content:space-between;gap:20px}
-.logo{display:flex;align-items:center;gap:10px}.logo-box{font-size:30px;font-weight:900;color:#0b57d0;border-left:6px solid #0b57d0;padding-left:8px}.logo-text{font-size:12px;letter-spacing:3px;color:#555;font-weight:bold}
-nav{display:flex;gap:20px}nav a{text-decoration:none;color:#172033;font-weight:600;font-size:14px}nav a:hover{color:#0b57d0}
-.hero{min-height:650px;background:linear-gradient(90deg,rgba(4,20,55,.94),rgba(4,40,100,.72)),url("https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=1800&q=80");background-size:cover;background-position:center;display:flex;align-items:center;color:#fff}
-.hero-content{max-width:1200px;width:100%;margin:auto;padding:50px 20px}.tag{display:inline-block;border:1px solid rgba(255,255,255,.5);padding:10px 18px;border-radius:30px;font-size:13px;letter-spacing:2px;margin-bottom:25px}
-.hero h1{font-size:58px;max-width:750px;line-height:1.1;margin-bottom:25px}.hero h1 span{color:#35a9ff}.hero p{max-width:650px;font-size:19px;line-height:1.7;color:#e2e8f5;margin-bottom:35px}
-.btn{display:inline-block;padding:16px 28px;text-decoration:none;border-radius:8px;font-weight:bold;margin-right:12px;margin-top:10px}.btn-primary{background:#0b84ff;color:#fff}.btn-secondary{background:#25d366;color:#fff}
-.trust{background:#fff;padding:30px 20px}.trust-box{max-width:1200px;margin:auto;display:grid;grid-template-columns:repeat(4,1fr);gap:20px;text-align:center}.trust-item{font-weight:bold;color:#23314d;padding:15px}
-.section{max-width:1200px;margin:auto;padding:80px 20px}.section-title{text-align:center;margin-bottom:15px;font-size:38px;color:#10244a}.section-subtitle{text-align:center;color:#667085;max-width:750px;margin:0 auto 45px;line-height:1.7}
-.products{display:grid;grid-template-columns:repeat(3,1fr);gap:25px}.card{background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 5px 25px rgba(0,0,0,.08);transition:.3s}.card:hover{transform:translateY(-7px)}.card img{width:100%;height:220px;object-fit:cover;display:block}.card-content{padding:25px}.card h3{font-size:22px;margin-bottom:12px;color:#14213d}.card p{color:#667085;line-height:1.6;font-size:15px}
-.segments{background:#0d1d3a;color:#fff}.segment-grid{max-width:1200px;margin:auto;padding:75px 20px;display:grid;grid-template-columns:repeat(4,1fr);gap:20px}.segment{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);padding:35px 20px;border-radius:12px;text-align:center}.segment h3{margin:0 0 10px;font-size:21px}.segment p{color:#cbd5e1;line-height:1.6}
-.about{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}.about-visual{min-height:360px;border-radius:15px;background:linear-gradient(135deg,#0b57d0,#06357d);display:flex;align-items:center;justify-content:center;color:#fff;padding:40px;text-align:center}.about-visual .icon{font-size:80px;margin-bottom:20px}.about-visual h3{font-size:30px}.about h2{font-size:38px;color:#10244a;margin-bottom:20px}.about p{color:#667085;line-height:1.8;margin-bottom:20px}
-.quote{background:linear-gradient(135deg,#0b57d0,#06357d);color:#fff}.quote-container{max-width:900px;margin:auto;padding:70px 20px;text-align:center}.quote h2{font-size:38px;margin-bottom:15px}.quote p{color:#dbeafe;margin-bottom:30px;line-height:1.7}.form{background:#fff;padding:30px;border-radius:15px;text-align:left}.form input,.form textarea{width:100%;padding:15px;margin-bottom:15px;border:1px solid #d0d5dd;border-radius:8px;font-size:15px}.form textarea{height:120px}.form button{background:#0b57d0;color:#fff;border:none;padding:16px 28px;border-radius:8px;font-size:16px;font-weight:bold;cursor:pointer}
-.contact{text-align:center}.contact p{margin:12px;color:#667085}
-footer{background:#091426;color:#cbd5e1;padding:50px 20px 20px}.footer-container{max-width:1200px;margin:auto;display:grid;grid-template-columns:2fr 1fr 1fr;gap:40px}footer h3{color:#fff;margin-bottom:18px}footer p{color:#aab4c4;line-height:2}.copyright{max-width:1200px;margin:40px auto 0;padding-top:20px;border-top:1px solid #243247;text-align:center}
-.whatsapp{position:fixed;right:20px;bottom:20px;background:#25d366;color:#fff;padding:16px 22px;border-radius:50px;text-decoration:none;font-weight:bold;box-shadow:0 5px 20px rgba(0,0,0,.25);z-index:999}
-@media(max-width:800px){.navbar{flex-wrap:wrap}.logo{margin:auto}.logo-text{display:none}nav{width:100%;justify-content:center;flex-wrap:wrap}.hero h1{font-size:40px}.products{grid-template-columns:1fr}.trust-box,.segment-grid{grid-template-columns:1fr 1fr}.about,.footer-container{grid-template-columns:1fr}}
-@media(max-width:480px){.trust-box,.segment-grid{grid-template-columns:1fr}.section-title,.about h2,.quote h2{font-size:30px}}
-</style>
-</head>
-<body>
-<header><div class="navbar"><div class="logo"><div class="logo-box">IT EXPERTS</div><div class="logo-text">COMPLETE IT SOLUTIONS</div></div><nav><a href="#home">Home</a><a href="#products">Products</a><a href="#solutions">Solutions</a><a href="#about">About</a><a href="#contact">Contact</a></nav></div></header>
-<section class="hero" id="home"><div class="hero-content"><div class="tag">COMPLETE IT SOLUTIONS FOR BUSINESS</div><h1>Your Trusted Partner for <span>Complete IT Solutions</span></h1><p>We supply reliable IT hardware, software and technology solutions for Corporate, Government, Resellers and Bulk requirements across India.</p><a href="#contact" class="btn btn-primary">Request a Quote →</a><a href="https://wa.me/919311968453" target="_blank" class="btn btn-secondary">WhatsApp Us</a></div></section>
-<section class="trust"><div class="trust-box"><div class="trust-item">✓ Genuine Products</div><div class="trust-item">✓ Warranty Backed</div><div class="trust-item">✓ PAN India Supply</div><div class="trust-item">✓ Bulk Order Support</div></div></section>
-<section class="section" id="products"><h2 class="section-title">Our IT Products &amp; Solutions</h2><p class="section-subtitle">From laptops and desktops to enterprise servers, networking and software, IT EXPERTS provides complete technology solutions for your business.</p><div class="products">
-<div class="card"><img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=800&q=80" alt="Laptop"><div class="card-content"><h3>Laptops</h3><p>Business, professional, gaming and enterprise laptops from major brands.</p></div></div>
-<div class="card"><img src="https://images.unsplash.com/photo-1593640408182-31c70c8268f5?auto=format&fit=crop&w=800&q=80" alt="Desktop"><div class="card-content"><h3>Desktops &amp; Workstations</h3><p>Branded and assembled desktops, workstations and customized PC solutions.</p></div></div>
-<div class="card"><img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=800&q=80" alt="Server"><div class="card-content"><h3>Servers &amp; Storage</h3><p>Enterprise servers, server RAM, SSD, HDD, NAS and storage solutions.</p></div></div>
-<div class="card"><img src="https://images.unsplash.com/photo-1544197150-b99a580bb7a8?auto=format&fit=crop&w=800&q=80" alt="Networking"><div class="card-content"><h3>Networking</h3><p>Switches, routers, firewalls, Wi-Fi and complete networking infrastructure.</p></div></div>
-<div class="card"><img src="https://images.unsplash.com/photo-1564466809058-bf4114d55352?auto=format&fit=crop&w=800&q=80" alt="Printer"><div class="card-content"><h3>Printers &amp; Accessories</h3><p>Printers, scanners, UPS, CCTV and essential IT accessories.</p></div></div>
-<div class="card"><img src="https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?auto=format&fit=crop&w=800&q=80" alt="Software"><div class="card-content"><h3>Software &amp; Licenses</h3><p>Genuine Windows, Microsoft Office, antivirus and business software licensing.</p></div></div>
-</div></section>
-<section class="segments" id="solutions"><div class="segment-grid"><div class="segment"><h3>Corporate</h3><p>Reliable IT procurement and infrastructure solutions for businesses.</p></div><div class="segment"><h3>Government</h3><p>Technology supply solutions for government and institutional requirements.</p></div><div class="segment"><h3>Resellers</h3><p>Competitive pricing and bulk supply support for IT resellers.</p></div><div class="segment"><h3>Bulk Supply</h3><p>Large quantity orders with customized quotation and sourcing support.</p></div></div></section>
-<section class="section" id="about"><div class="about"><div class="about-visual"><div><div class="icon">💻</div><h3>Complete IT Solutions</h3><p style="color:#dbeafe;margin-top:12px">Hardware • Software • Servers • Networking</p></div></div><div><h2>Why Choose IT EXPERTS?</h2><p>IT EXPERTS is your complete technology partner for IT hardware, software, networking and enterprise infrastructure requirements.</p><p>We understand the needs of Corporate, Government departments, resellers and businesses looking for reliable products, competitive pricing and professional service.</p><p>Our goal is simple — provide the right IT solution at the right price.</p></div></div></section>
-<section class="quote" id="contact"><div class="quote-container"><h2>Request a Quote</h2><p>Send us your requirement and our team will provide you with the best possible solution.</p><div class="form"><form onsubmit="sendQuote();return false;"><input type="text" id="name" placeholder="Your Name" required><input type="text" id="company" placeholder="Company Name"><input type="tel" id="phone" placeholder="Phone Number" required><input type="email" id="email" placeholder="Email Address"><textarea id="requirement" placeholder="Tell us your requirement..." required></textarea><button type="submit">Send Requirement on WhatsApp</button></form></div></div></section>
-<section class="section contact"><h2 class="section-title">Get In Touch</h2><p>Email: itexpert1993@gmail.com</p><p>Business: IT EXPERTS – Complete IT Solutions</p><p>Serving Corporate, Government, Resellers &amp; Bulk Customers Across India</p></section>
-<footer><div class="footer-container"><div><h3>IT EXPERTS</h3><p>Complete IT Solutions for businesses across India.<br>Hardware, software, networking, servers and technology solutions.</p></div><div><h3>Products</h3><p>Laptops</p><p>Desktops</p><p>Servers &amp; Storage</p><p>Networking</p></div><div><h3>Business Segments</h3><p>Corporate</p><p>Government</p><p>Resellers</p><p>Bulk Supply</p></div></div><div class="copyright">© 2026 IT EXPERTS. All Rights Reserved.</div></footer>
-<a href="https://wa.me/919311968453" target="_blank" class="whatsapp">WhatsApp Us</a>
-<script>
-function sendQuote(){
-const name=document.getElementById("name").value.trim();
-const company=document.getElementById("company").value.trim();
-const phone=document.getElementById("phone").value.trim();
-const email=document.getElementById("email").value.trim();
-const requirement=document.getElementById("requirement").value.trim();
-const whatsappNumber="919311968453";
-const message="Hello IT EXPERTS,\n\nName: "+name+"\nCompany: "+(company||"Not provided")+"\nPhone: "+phone+"\nEmail: "+(email||"Not provided")+"\n\nRequirement:\n"+requirement;
-window.open("https://wa.me/"+whatsappNumber+"?text="+encodeURIComponent(message),"_blank");
-}
-</script>
-</body>
-</html>
+Saturday 7:45 PM
+IT EXPERTS_GoogleQR_2026-08-22-141500.pdf
+PDF
+YE KAHA USE HOGA
+
+Haan bhai 👍 Ye Google Business Profile par Post banane ka option hai. Isse aapka update Google Search aur Maps par IT EXPERTS ke profile par dikh sakta hai.
+
+Abhi Update select hi rehne do.
+
+Description me ye copy-paste karo:
+
+Looking for IT products in bulk?
+
+IT EXPERTS provides IT hardware and technology solutions for Corporate, Government & Reseller requirements.
+
+💻 Laptops & Desktops
+🖥️ Servers & Workstations
+💾 RAM, SSD & Storage
+🖨️ Printers & IT Accessories
+🌐 Networking & IT Solutions
+
+Bulk orders and business requirements welcome.
+
+Visit our website: theitexperts.in
+
+Right side me:
+
+Jo humne IT EXPERTS ki photos banayi hain, unme se 1–2 photos upload karo.
+
+Phir Post button dabao. ✅
+
+Isse aapki Google Business Profile active lagegi aur customers ko aapke products/services ka update dikhega.
+
+Edit
+Edit
+Edit
+YAHA HU 
+END ME AGYA
+Edit
+SUGEST MODEL
+yaha hu me 
+yaha aa gya
+yaha hu
+yaha aa gya 
+yaha ayga
+yaha hu
+Pasted text(1).txt
+Document
+ye pura code hai sahi krke do 
+Pasted text(2).txt
+Document
+ye aya
+dekho kya aya
+ye page bol rahe the kya
+
+Haan bhai, bilkul yahi page bol raha tha 👍
+
+Ye tumhara GitHub profile page hai. Isme upar Popular repositories ke andar:
+
+itexperts-website
+
+dikh raha hai.
+
+👉 Ab itexperts-website par click karo.
+
+Uske andar tumhari website ki files milengi, jaise index.html. Wahi se hum pura code ek baar me copy kar sakte hain.
+
+pura code mil gya ab 
+
+Haan bhai, ab perfect 👍 Pura website code mil gaya. Ab tumhe one-by-one code dhoondhne ki zarurat nahi hai.
+
+Main isi complete IT EXPERTS code ko base bana ke properly fix karunga—Products, dropdown links, laptop section, photos aur extra/furniture images sab.
+
+Ab tum kuch change mat karo. Main pehle pura code check karta hoon.
+
+Ab bhai asli problem mil gayi. Pura code check kar liya. 👍
+
+Main problems:
+WhatsApp code me error hai — line 723 me:
+const whatsappNumber = const whatsappNumber = ...
+Is wajah se JavaScript error aa sakta hai.
+About section me office/furniture wali photo lagi hui hai, isi liye tumhe furniture photo dikh rahi thi.
+Products abhi simple cards hain, Laptop par click karne se separate laptop products section properly open nahi hota.
+
+Ab hum isi pure code ko base bana ke website finish karenge. Ab tukdo me nahi—main jo bhi fix dunga exact copy-paste wala dunga.
+
+Pasted text(3).txt
+Document
+ye pura code hai ise sahi krke do
+
+Haan bhai, maine pura code sahi karke ek complete file bana di hai. Original code ki structure rakhi hai aur main problems fix ki hain.
+
+Maine kya fix kiya:
+✅ WhatsApp ka JavaScript error fix
+✅ WhatsApp number 919311968453 properly add
+✅ Top aur floating WhatsApp button working
+✅ Furniture/office wali About photo hata di
+✅ Products ke cards clean rakhe
+✅ Mobile responsive
+✅ Extra broken code hata diya
+
+Ye file download/open karke iska pura code copy karke apne index.html me replace kar do:
+
+Download corrected IT EXPERTS code
+
+Important: Purana code CTRL + A → Delete → is file ka pura code paste → Save/Commit. 
+
+itexperts-corrected.html
+HTML
+
+ye pura code hai ise sahi krke do
