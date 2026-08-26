@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+
 <html lang="en">
 <head>
 <meta charset="UTF-8">
@@ -49,7 +49,8 @@
 </div></section>
 <section class="section product-section" id="networking"><div class="product-label">🌐 NETWORKING</div><h2 class="section-title">Networking Solutions</h2><p class="section-subtitle">Reliable networking hardware and infrastructure for offices and enterprises.</p><div class="products">
 <div class="card"><img loading="lazy" src="https://images.unsplash.com/photo-1544197150-b99a580bb7a8?auto=format&fit=crop&w=800&q=80" alt="Network Switch"><div class="card-content"><h3>Network Switches</h3><p>Managed and unmanaged switches for office and enterprise connectivity.</p><button class="enquire-btn" data-product="Network Switches">Enquire Now</button></div></div>
-<img src="https://images.unsplash.com/photo-1604014237800-1c9102c219da?auto=format&fit=crop&w=900&q=80" alt="Wi-Fi Access Point"><div class="card"><img loading="lazy" src="https://images.unsplash.com/photo-1551703599-6b3e8379aa8c?auto=format&fit=crop&w=800&q=80" alt="Router and Firewall"><div class="card-content"><h3>Routers & Firewalls</h3><p>Routers, security appliances and network protection solutions.</p><button class="enquire-btn" data-product="Routers & Firewalls">Enquire Now</button></div></div>
+<div class="card"><img loading="lazy" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 700'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop stop-color='%230b57d0'/%3E%3Cstop offset='1' stop-color='%230b1f43'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='1200' height='700' fill='url(%23g)'/%3E%3Ccircle cx='600' cy='290' r='42' fill='none' stroke='white' stroke-width='22'/%3E%3Cpath d='M470 290a130 130 0 0 1 260 0M390 290a210 210 0 0 1 420 0' fill='none' stroke='%2353c1ff' stroke-width='22' stroke-linecap='round'/%3E%3Crect x='350' y='420' width='500' height='100' rx='28' fill='white' opacity='.16'/%3E%3Ccircle cx='450' cy='470' r='13' fill='%2353c1ff'/%3E%3Ccircle cx='520' cy='470' r='13' fill='%2353c1ff'/%3E%3Ctext x='600' y='620' text-anchor='middle' font-family='Arial' font-size='48' font-weight='700' fill='white'%3EWi-Fi %26 Access Points%3C/text%3E%3C/svg%3E" alt="Wi-Fi Access Point"><div class="card-content"><h3>Wi-Fi & Access Points</h3><p>Business Wi-Fi, access points and wireless networking infrastructure.</p><button class="enquire-btn" data-product="Wi-Fi & Access Points">Enquire Now</button></div></div>
+<div class="card"><img loading="lazy" src="https://images.unsplash.com/photo-1551703599-6b3e8379aa8c?auto=format&fit=crop&w=800&q=80" alt="Router and Firewall"><div class="card-content"><h3>Routers & Firewalls</h3><p>Routers, security appliances and network protection solutions.</p><button class="enquire-btn" data-product="Routers & Firewalls">Enquire Now</button></div></div>
 </div></section>
 <section class="section product-section" id="printers"><div class="product-label">🖨️ PRINTERS</div><h2 class="section-title">Printing & Scanning Solutions</h2><p class="section-subtitle">Office, commercial and high-volume printing solutions.</p><div class="products">
 <div class="card"><img loading="lazy" src="https://images.unsplash.com/photo-1612815154858-60aa4c59eaa6?auto=format&fit=crop&w=800&q=80" alt="Laser Printer"><div class="card-content"><h3>Laser Printers</h3><p>Mono and colour laser printers for office and business requirements.</p><button class="enquire-btn" data-product="Laser Printers">Enquire Now</button></div></div>
@@ -67,6 +68,17 @@
 <section class="section contact"><h2 class="section-title">Get In Touch</h2><p>📞 Phone / WhatsApp: <a href="tel:+919311968453">+91 9311968453</a></p><p>📧 Email: <a href="mailto:itexpert1993@gmail.com">itexpert1993@gmail.com</a></p><p>Business: IT EXPERTS – Complete IT Solutions</p><p>Serving Corporate, Government, Resellers & Bulk Customers Across India</p></section>
 <footer><div class="footer-container"><div><h3>IT EXPERTS</h3><p>Complete IT Solutions for businesses across India.<br>Hardware, software, networking, servers and technology solutions.</p><p>📞 +91 9311968453</p><p>📧 itexpert1993@gmail.com</p></div><div><h3>Products</h3><p><a href="#laptops">Laptops</a></p><p><a href="#desktops">Desktops</a></p><p><a href="#servers">Servers & Storage</a></p><p><a href="#networking">Networking</a></p><p><a href="#printers">Printers</a></p><p><a href="#accessories">Accessories & Software</a></p></div><div><h3>Business Segments</h3><p>Corporate</p><p>Government</p><p>Resellers</p><p>Bulk Supply</p></div></div><div class="copyright">© 2026 IT EXPERTS. All Rights Reserved.</div></footer>
 <a href="https://wa.me/919311968453" class="whatsapp" target="_blank">WhatsApp Us</a>
+
+<script>
+document.querySelectorAll("img").forEach(function(img){
+  img.addEventListener("error", function(){
+    if (this.dataset.fallbackApplied) return;
+    this.dataset.fallbackApplied = "true";
+    this.src = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 500'%3E%3Crect width='800' height='500' fill='%23eaf2ff'/%3E%3Ctext x='400' y='250' text-anchor='middle' font-family='Arial' font-size='42' font-weight='700' fill='%230b57d0'%3EIT EXPERTS%3C/text%3E%3C/svg%3E";
+  });
+});
+</script>
+
 <script>
 const menuToggle=document.getElementById("menuToggle"),mainNav=document.getElementById("mainNav"),productDropdown=document.getElementById("productDropdown"),productToggle=document.getElementById("productToggle");
 menuToggle.addEventListener("click",()=>{mainNav.classList.toggle("open");menuToggle.textContent=mainNav.classList.contains("open")?"✕":"☰"});
